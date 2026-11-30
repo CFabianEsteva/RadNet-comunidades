@@ -1,0 +1,128 @@
+estacion,marcada_sin_control,racha_sin_control,marcada_con_control,racha_con_control,fraccion_bajo_con_control,tipo_con_control,racha_inicio,racha_fin,categoria,comunidad,estado,ciudad,pagerank,ranking
+AK_anchorage,True,11,True,8,0.3882,estructural,2025-02-15,2025-05-31,Persiste sin lluvia,1,AK,Anchorage,0.0041,120
+AK_fairbanks,True,8,True,9,0.4110,estructural,2025-05-16,2025-09-13,Persiste sin lluvia,1,AK,Fairbanks,0.0036,124
+AK_juneau,True,24,True,7,0.5217,estructural,2022-03-18,2022-06-16,Persiste sin lluvia,1,AK,Juneau,0.0035,125
+AL_birmingham,False,0,False,1,0.0058,,2026-05-26,2026-05-26,,1,AL,Birmingham,0.0090,44
+AL_mobile,False,0,False,1,0.0066,,2020-07-14,2020-07-14,,1,AL,Mobile,0.0082,54
+AL_montgomery,False,2,False,5,0.0335,,2022-02-01,2022-04-02,,1,AL,Montgomery,0.0108,10
+AR_fort_smith,False,2,False,3,0.0175,,2023-04-12,2023-05-12,,5,AR,Fort Smith,0.0071,85
+AR_little_rock,True,16,True,16,0.3544,estructural,2021-08-02,2022-03-18,Persiste sin lluvia,4,AR,Little Rock,0.0037,122
+AZ_phoenix,False,3,False,4,0.0265,,2026-07-10,2026-08-24,,2,AZ,Phoenix,0.0096,26
+AZ_tucson,False,5,False,5,0.0610,,2022-07-01,2022-08-30,,2,AZ,Tucson,0.0078,69
+CA_anaheim,False,0,False,0,0.0000,,,,,2,CA,Anaheim,0.0086,50
+CA_bakersfield,False,0,False,0,0.0000,,,,,2,CA,Bakersfield,0.0091,42
+CA_eureka,True,9,True,11,0.1611,episodio,2020-01-01,2020-05-30,Persiste sin lluvia,2,CA,Eureka,0.0058,107
+CA_los_angeles,False,0,False,0,0.0000,,,,,2,CA,Los Angeles,0.0098,22
+CA_riverside,False,0,False,0,0.0000,,,,,2,CA,Riverside,0.0112,6
+CA_sacramento,False,0,False,1,0.0057,,2021-05-19,2021-05-19,,2,CA,Sacramento,0.0092,34
+CA_san_bernardino_county,False,0,False,0,0.0000,,,,,2,CA,San Bernardino County,0.0117,2
+CA_san_diego,False,0,False,0,0.0000,,,,,2,CA,San Diego,0.0096,27
+CA_san_francisco,False,0,False,0,0.0000,,,,,2,CA,San Francisco,0.0075,78
+CA_san_jose,False,1,False,1,0.0053,,2020-07-29,2020-07-29,,2,CA,San Jose,0.0092,38
+CO_colorado_springs,False,5,False,2,0.0562,,2021-07-03,2021-07-18,,7,CO,Colorado Springs,0.0057,111
+CO_denver,False,2,False,4,0.0421,,2025-05-31,2025-07-15,,7,CO,Denver,0.0066,94
+CT_hartford,False,2,True,6,0.0956,episodio,2021-03-19,2021-06-03,Aparece al quitar lluvia,3,CT,Hartford,0.0057,110
+DC_washington,False,0,False,0,0.0000,,,,,3,DC,Washington,0.0111,7
+FL_jacksonville,False,2,False,2,0.0410,,2024-05-06,2024-05-21,,1,FL,Jacksonville,0.0077,70
+FL_miami,True,6,False,5,0.1828,,2024-03-22,2024-05-21,La lluvia lo explica,1,FL,Miami,0.0037,123
+FL_orlando,False,5,False,2,0.0865,,2019-11-02,2019-11-17,,1,FL,Orlando,0.0057,112
+FL_tallahassee,False,3,False,0,0.0000,,,,,1,FL,Tallahassee,0.0084,52
+FL_tampa,True,12,True,6,0.1679,episodio,2022-12-28,2023-03-13,Persiste sin lluvia,1,FL,Tampa,0.0039,121
+GA_atlanta,False,5,False,3,0.0710,,2020-04-30,2020-05-30,,1,GA,Atlanta,0.0067,93
+GA_augusta,False,1,False,0,0.0000,,,,,1,GA,Augusta,0.0093,33
+HI_honolulu,True,21,True,19,0.5390,estructural,2024-01-07,2024-10-03,Persiste sin lluvia,1,HI,Honolulu,0.0029,126
+IA_des_moines,False,0,False,0,0.0000,,,,,6,IA,Des Moines,0.0078,68
+IA_mason_city,False,0,False,0,0.0000,,,,,6,IA,Mason City,0.0092,40
+ID_boise,False,0,False,1,0.0106,,2022-07-01,2022-07-01,,7,ID,Boise,0.0067,91
+ID_idaho_falls,False,1,False,0,0.0000,,,,,7,ID,Idaho Falls,0.0115,3
+IL_aurora,False,0,False,0,0.0000,,,,,6,IL,Aurora,0.0068,90
+IL_champaign,False,0,False,0,0.0000,,,,,4,IL,Champaign,0.0073,82
+IL_chicago,False,0,False,0,0.0000,,,,,6,IL,Chicago,0.0105,13
+IN_fort_wayne,False,0,False,0,0.0000,,,,,4,IN,Fort Wayne,0.0076,72
+IN_indianapolis,False,0,False,0,0.0000,,,,,4,IN,Indianapolis,0.0090,43
+KS_kansas_city,False,5,False,4,0.0729,,2022-07-01,2022-08-15,,6,KS,Kansas City,0.0065,97
+KS_wichita,False,2,False,1,0.0104,,2022-06-16,2022-06-16,,5,KS,Wichita,0.0076,73
+KY_lexington,False,0,False,0,0.0000,,,,,4,KY,Lexington,0.0097,23
+KY_louisville,False,0,False,0,0.0000,,,,,4,KY,Louisville,0.0079,64
+KY_paducah,False,0,False,0,0.0000,,,,,4,KY,Paducah,0.0089,45
+LA_baton_rouge,False,4,False,1,0.0204,,2023-05-12,2023-05-12,,1,LA,Baton Rouge,0.0080,62
+MA_boston,False,0,False,0,0.0000,,,,,3,MA,Boston,0.0092,41
+MA_worcester,False,0,False,1,0.0070,,2025-05-16,2025-05-16,,3,MA,Worcester,0.0078,65
+MD_baltimore,False,0,False,0,0.0000,,,,,3,MD,Baltimore,0.0096,25
+ME_orono,True,6,True,6,0.0465,episodio,2020-08-13,2020-10-27,Persiste sin lluvia,3,ME,Orono,0.0054,114
+ME_portland,False,1,False,0,0.0000,,,,,3,ME,Portland,0.0077,71
+MI_bay_city,False,0,False,0,0.0000,,,,,6,MI,Bay City,0.0080,60
+MI_detroit,False,0,False,1,0.0054,,2021-05-03,2021-05-03,,4,MI,Detroit,0.0093,32
+MI_grand_rapids,False,1,False,3,0.0173,,2021-05-03,2021-06-03,,6,MI,Grand Rapids,0.0094,30
+MN_duluth,False,0,False,1,0.0052,,2023-07-11,2023-07-11,,6,MN,Duluth,0.0062,102
+MN_st_paul,False,0,False,0,0.0000,,,,,6,MN,St. Paul,0.0092,35
+MO_jefferson_city,False,2,False,2,0.0596,,2021-04-03,2021-04-18,,5,MO,Jefferson City,0.0072,84
+MO_springfield,False,2,False,3,0.0440,,2023-07-26,2023-08-25,,5,MO,Springfield,0.0071,86
+MS_jackson,False,0,False,2,0.0258,,2026-07-10,2026-07-25,,1,MS,Jackson,0.0081,56
+MT_billings,False,4,False,2,0.0479,,2019-04-29,2019-05-14,,7,MT,Billings,0.0058,108
+MT_kalispell,False,0,False,0,0.0000,,,,,7,MT,Kalispell,0.0080,59
+NC_charlotte,False,0,False,1,0.0119,,2025-04-16,2025-04-16,,1,NC,Charlotte,0.0099,19
+NC_greensboro,True,8,False,4,0.1043,,2021-08-17,2021-10-01,La lluvia lo explica,3,NC,Greensboro,0.0060,105
+NC_raleigh,False,5,True,7,0.0710,episodio,2020-06-29,2020-09-27,Aparece al quitar lluvia,1,NC,Raleigh,0.0075,79
+NC_wilmington,False,1,False,3,0.0409,,2026-05-11,2026-06-10,,1,NC,Wilmington,0.0072,83
+ND_bismarck,True,7,True,7,0.1250,episodio,2019-05-29,2019-08-27,Persiste sin lluvia,6,ND,Bismarck,0.0051,118
+NE_lincoln,False,2,False,2,0.0240,,2022-05-17,2022-06-01,,6,NE,Lincoln,0.0088,46
+NE_omaha,False,0,False,2,0.0169,,2026-05-26,2026-06-10,,6,NE,Omaha,0.0093,31
+NH_concord,False,0,False,1,0.0125,,2022-07-16,2022-07-16,,3,NH,Concord,0.0092,39
+NH_portsmouth,True,7,True,6,0.0701,episodio,2019-07-28,2019-10-18,Persiste sin lluvia,3,NH,Portsmouth,0.0071,87
+NJ_edison,False,0,False,0,0.0000,,,,,3,NJ,Edison,0.0092,36
+NM_albuquerque,True,8,True,6,0.1413,episodio,2024-08-04,2024-10-18,Persiste sin lluvia,2,NM,Albuquerque,0.0047,119
+NM_carlsbad,True,11,True,11,0.2500,episodio,2019-04-14,2019-09-11,Persiste sin lluvia,2,NM,Carlsbad,0.0065,96
+NM_navajo_lake,False,4,False,5,0.1293,,2021-07-03,2021-09-01,,2,NM,Navajo Lake,0.0099,20
+NV_las_vegas,True,7,True,7,0.0833,episodio,2019-05-14,2019-08-12,Persiste sin lluvia,2,NV,Las Vegas,0.0085,51
+NV_reno,False,2,False,2,0.0212,,2019-05-14,2019-05-29,,2,NV,Reno,0.0104,15
+NY_albany,False,0,False,0,0.0000,,,,,3,NY,Albany,0.0110,9
+NY_lockport,False,2,False,1,0.0109,,2019-11-17,2019-11-17,,4,NY,Lockport,0.0075,76
+NY_new_york_city,False,0,False,2,0.0116,,2021-05-19,2021-06-03,,3,NY,New York City,0.0100,17
+NY_syracuse,False,0,False,0,0.0000,,,,,3,NY,Syracuse,0.0069,88
+NY_yaphank,True,15,True,14,0.3724,estructural,2021-05-19,2021-11-30,Persiste sin lluvia,5,NY,Yaphank,0.0024,127
+OH_cincinnati,False,0,False,0,0.0000,,,,,4,OH,Cincinnati,0.0081,57
+OH_cleveland,False,0,False,0,0.0000,,,,,4,OH,Cleveland,0.0079,63
+OH_columbus,False,0,False,0,0.0000,,,,,4,OH,Columbus,0.0095,29
+OH_toledo,False,0,False,0,0.0000,,,,,4,OH,Toledo,0.0113,4
+OK_oklahoma_city,False,0,False,2,0.0104,,2019-04-29,2019-05-14,,5,OK,Oklahoma City,0.0075,75
+OK_tulsa,False,1,False,1,0.0052,,2023-07-11,2023-07-11,,5,OK,Tulsa,0.0081,58
+OR_corvallis,True,6,False,3,0.0169,,2023-04-12,2023-05-12,La lluvia lo explica,7,OR,Corvallis,0.0105,12
+OR_portland,False,1,False,2,0.0145,,2019-03-30,2019-04-14,,7,OR,Portland,0.0100,16
+PA_bloomsburg,False,0,False,2,0.0115,,2025-05-16,2025-05-31,,3,PA,Bloomsburg,0.0066,95
+PA_philadelphia,False,0,False,0,0.0000,,,,,3,PA,Philadelphia,0.0100,18
+PA_pittsburgh,False,0,False,0,0.0000,,,,,4,PA,Pittsburgh,0.0082,55
+SC_columbia,False,0,False,0,0.0000,,,,,1,SC,Columbia,0.0112,5
+SD_pierre,False,5,False,5,0.0747,,2023-04-12,2023-06-11,,6,SD,Pierre,0.0063,101
+SD_rapid_city,True,8,True,14,0.2727,episodio,2023-03-28,2023-10-09,Persiste sin lluvia,7,SD,Rapid City,0.0058,106
+TN_knoxville,False,2,False,0,0.0000,,,,,4,TN,Knoxville,0.0061,103
+TN_memphis,False,5,False,3,0.0621,,2026-07-25,2026-08-24,,4,TN,Memphis,0.0078,67
+TN_nashville,False,0,False,0,0.0000,,,,,4,TN,Nashville,0.0092,37
+TX_amarillo,True,9,True,10,0.2606,episodio,2021-02-02,2021-06-18,Persiste sin lluvia,5,TX,Amarillo,0.0052,117
+TX_austin,False,1,False,2,0.0128,,2021-10-31,2021-11-15,,5,TX,Austin,0.0080,61
+TX_corpus_christi,True,6,False,3,0.0493,,2026-09-08,2026-10-08,La lluvia lo explica,5,TX,Corpus Christi,0.0074,80
+TX_dallas,False,0,False,0,0.0000,,,,,5,TX,Dallas,0.0110,8
+TX_el_paso,True,6,True,6,0.1559,episodio,2024-06-20,2024-09-03,Persiste sin lluvia,2,TX,El Paso,0.0061,104
+TX_fort_worth,False,0,False,0,0.0000,,,,,5,TX,Fort Worth,0.0096,28
+TX_harlingen,True,6,True,6,0.2333,episodio,2019-03-15,2019-05-29,Persiste sin lluvia,5,TX,Harlingen,0.0057,109
+TX_houston,False,4,False,2,0.0129,,2024-04-06,2024-04-21,,5,TX,Houston,0.0078,66
+TX_lubbock,False,3,False,4,0.0938,,2025-04-16,2025-05-31,,5,TX,Lubbock,0.0063,100
+TX_san_angelo,False,1,False,2,0.0121,,2024-04-21,2024-05-06,,5,TX,San Angelo,0.0063,99
+TX_san_antonio,False,0,False,0,0.0000,,,,,5,TX,San Antonio,0.0084,53
+UT_salt_lake_city,False,3,False,2,0.0331,,2021-07-18,2021-08-02,,7,UT,Salt Lake City,0.0088,47
+UT_st_george,True,6,True,6,0.1149,episodio,2024-04-21,2024-07-05,Persiste sin lluvia,2,UT,St. George,0.0054,115
+VA_harrisonburg,False,1,False,3,0.0162,,2018-11-15,2018-12-15,,3,VA,Harrisonburg,0.0075,77
+VA_richmond,False,0,False,0,0.0000,,,,,3,VA,Richmond,0.0097,24
+VA_virginia_beach,False,4,True,7,0.1361,episodio,2026-05-26,2026-08-24,Aparece al quitar lluvia,1,VA,Virginia Beach,0.0064,98
+VT_burlington,False,0,False,0,0.0000,,,,,3,VT,Burlington,0.0075,74
+WA_ellensburg,False,0,False,0,0.0000,,,,,7,WA,Ellensburg,0.0087,48
+WA_olympia,False,0,False,0,0.0000,,,,,7,WA,Olympia,0.0073,81
+WA_richland,False,1,False,1,0.0063,,2022-08-30,2022-08-30,,7,WA,Richland,0.0106,11
+WA_seattle,True,11,True,6,0.1734,episodio,2024-04-06,2024-06-20,Persiste sin lluvia,7,WA,Seattle,0.0052,116
+WA_spokane,False,0,False,0,0.0000,,,,,7,WA,Spokane,0.0104,14
+WI_la_crosse,False,0,False,0,0.0000,,,,,6,WI,La Crosse,0.0098,21
+WI_madison,False,0,False,0,0.0000,,,,,6,WI,Madison,0.0128,1
+WI_milwaukee,False,0,False,0,0.0000,,,,,6,WI,Milwaukee,0.0086,49
+WI_shawano,False,0,False,0,0.0000,,,,,6,WI,Shawano,0.0067,92
+WV_charleston,False,0,False,0,0.0000,,,,,4,WV,Charleston,0.0068,89
+WY_casper,False,5,False,5,0.0811,,2022-12-13,2023-02-11,,7,WY,Casper,0.0055,113

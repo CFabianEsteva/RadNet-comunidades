@@ -1,0 +1,1396 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="AK_anchorage" />
+    <node id="AK_fairbanks" />
+    <node id="AK_juneau" />
+    <node id="AL_birmingham" />
+    <node id="AL_mobile" />
+    <node id="AL_montgomery" />
+    <node id="AR_fort_smith" />
+    <node id="AR_little_rock" />
+    <node id="AZ_phoenix" />
+    <node id="AZ_tucson" />
+    <node id="CA_anaheim" />
+    <node id="CA_bakersfield" />
+    <node id="CA_eureka" />
+    <node id="CA_los_angeles" />
+    <node id="CA_riverside" />
+    <node id="CA_sacramento" />
+    <node id="CA_san_bernardino_county" />
+    <node id="CA_san_diego" />
+    <node id="CA_san_francisco" />
+    <node id="CA_san_jose" />
+    <node id="CO_colorado_springs" />
+    <node id="CO_denver" />
+    <node id="CT_hartford" />
+    <node id="DC_washington" />
+    <node id="FL_jacksonville" />
+    <node id="FL_miami" />
+    <node id="FL_orlando" />
+    <node id="FL_tallahassee" />
+    <node id="FL_tampa" />
+    <node id="GA_atlanta" />
+    <node id="GA_augusta" />
+    <node id="HI_honolulu" />
+    <node id="IA_des_moines" />
+    <node id="IA_mason_city" />
+    <node id="ID_boise" />
+    <node id="ID_idaho_falls" />
+    <node id="IL_aurora" />
+    <node id="IL_champaign" />
+    <node id="IL_chicago" />
+    <node id="IN_fort_wayne" />
+    <node id="IN_indianapolis" />
+    <node id="KS_kansas_city" />
+    <node id="KS_wichita" />
+    <node id="KY_lexington" />
+    <node id="KY_louisville" />
+    <node id="KY_paducah" />
+    <node id="LA_baton_rouge" />
+    <node id="MA_boston" />
+    <node id="MA_worcester" />
+    <node id="MD_baltimore" />
+    <node id="ME_orono" />
+    <node id="ME_portland" />
+    <node id="MI_bay_city" />
+    <node id="MI_detroit" />
+    <node id="MI_grand_rapids" />
+    <node id="MN_duluth" />
+    <node id="MN_st_paul" />
+    <node id="MO_jefferson_city" />
+    <node id="MO_springfield" />
+    <node id="MS_jackson" />
+    <node id="MT_billings" />
+    <node id="MT_kalispell" />
+    <node id="NC_charlotte" />
+    <node id="NC_greensboro" />
+    <node id="NC_raleigh" />
+    <node id="NC_wilmington" />
+    <node id="ND_bismarck" />
+    <node id="NE_lincoln" />
+    <node id="NE_omaha" />
+    <node id="NH_concord" />
+    <node id="NH_portsmouth" />
+    <node id="NJ_edison" />
+    <node id="NM_albuquerque" />
+    <node id="NM_carlsbad" />
+    <node id="NM_navajo_lake" />
+    <node id="NV_las_vegas" />
+    <node id="NV_reno" />
+    <node id="NY_albany" />
+    <node id="NY_lockport" />
+    <node id="NY_new_york_city" />
+    <node id="NY_syracuse" />
+    <node id="NY_yaphank" />
+    <node id="OH_cincinnati" />
+    <node id="OH_cleveland" />
+    <node id="OH_columbus" />
+    <node id="OH_toledo" />
+    <node id="OK_oklahoma_city" />
+    <node id="OK_tulsa" />
+    <node id="OR_corvallis" />
+    <node id="OR_portland" />
+    <node id="PA_bloomsburg" />
+    <node id="PA_philadelphia" />
+    <node id="PA_pittsburgh" />
+    <node id="SC_columbia" />
+    <node id="SD_pierre" />
+    <node id="SD_rapid_city" />
+    <node id="TN_knoxville" />
+    <node id="TN_memphis" />
+    <node id="TN_nashville" />
+    <node id="TX_amarillo" />
+    <node id="TX_austin" />
+    <node id="TX_corpus_christi" />
+    <node id="TX_dallas" />
+    <node id="TX_el_paso" />
+    <node id="TX_fort_worth" />
+    <node id="TX_harlingen" />
+    <node id="TX_houston" />
+    <node id="TX_lubbock" />
+    <node id="TX_san_angelo" />
+    <node id="TX_san_antonio" />
+    <node id="UT_salt_lake_city" />
+    <node id="UT_st_george" />
+    <node id="VA_harrisonburg" />
+    <node id="VA_richmond" />
+    <node id="VA_virginia_beach" />
+    <node id="VT_burlington" />
+    <node id="WA_ellensburg" />
+    <node id="WA_olympia" />
+    <node id="WA_richland" />
+    <node id="WA_seattle" />
+    <node id="WA_spokane" />
+    <node id="WI_la_crosse" />
+    <node id="WI_madison" />
+    <node id="WI_milwaukee" />
+    <node id="WI_shawano" />
+    <node id="WV_charleston" />
+    <node id="WY_casper" />
+    <edge source="AK_anchorage" target="AK_fairbanks">
+      <data key="d0">0.20789986397196472</data>
+    </edge>
+    <edge source="AK_anchorage" target="AK_juneau">
+      <data key="d0">0.18712318601966837</data>
+    </edge>
+    <edge source="AK_anchorage" target="SD_pierre">
+      <data key="d0">0.08990937486585898</data>
+    </edge>
+    <edge source="AK_anchorage" target="SC_columbia">
+      <data key="d0">0.0827657095029866</data>
+    </edge>
+    <edge source="AK_anchorage" target="AZ_phoenix">
+      <data key="d0">0.0752857679785628</data>
+    </edge>
+    <edge source="AK_fairbanks" target="FL_tallahassee">
+      <data key="d0">0.1035597377181216</data>
+    </edge>
+    <edge source="AK_fairbanks" target="AK_juneau">
+      <data key="d0">0.08599738831821707</data>
+    </edge>
+    <edge source="AK_fairbanks" target="NM_carlsbad">
+      <data key="d0">0.07872897369746068</data>
+    </edge>
+    <edge source="AK_fairbanks" target="TN_knoxville">
+      <data key="d0">0.06626330930029155</data>
+    </edge>
+    <edge source="AK_juneau" target="NH_concord">
+      <data key="d0">0.06585174344161039</data>
+    </edge>
+    <edge source="AK_juneau" target="ME_portland">
+      <data key="d0">0.06359403543890575</data>
+    </edge>
+    <edge source="AK_juneau" target="NC_charlotte">
+      <data key="d0">0.05778521852173062</data>
+    </edge>
+    <edge source="AK_juneau" target="NY_yaphank">
+      <data key="d0">0.056987900577072204</data>
+    </edge>
+    <edge source="AL_birmingham" target="AL_montgomery">
+      <data key="d0">0.5831195746668861</data>
+    </edge>
+    <edge source="AL_birmingham" target="GA_atlanta">
+      <data key="d0">0.4389345319778648</data>
+    </edge>
+    <edge source="AL_birmingham" target="TN_nashville">
+      <data key="d0">0.4242986222585665</data>
+    </edge>
+    <edge source="AL_birmingham" target="MS_jackson">
+      <data key="d0">0.38366978699408844</data>
+    </edge>
+    <edge source="AL_birmingham" target="TN_memphis">
+      <data key="d0">0.36268672377907707</data>
+    </edge>
+    <edge source="AL_birmingham" target="AL_mobile">
+      <data key="d0">0.35215822604719516</data>
+    </edge>
+    <edge source="AL_birmingham" target="LA_baton_rouge">
+      <data key="d0">0.27469949534187416</data>
+    </edge>
+    <edge source="AL_mobile" target="LA_baton_rouge">
+      <data key="d0">0.5459657170242874</data>
+    </edge>
+    <edge source="AL_mobile" target="AL_montgomery">
+      <data key="d0">0.4505903799410039</data>
+    </edge>
+    <edge source="AL_mobile" target="FL_tallahassee">
+      <data key="d0">0.4353678961576696</data>
+    </edge>
+    <edge source="AL_mobile" target="MS_jackson">
+      <data key="d0">0.3742639780824566</data>
+    </edge>
+    <edge source="AL_mobile" target="FL_jacksonville">
+      <data key="d0">0.24820160001228805</data>
+    </edge>
+    <edge source="AL_montgomery" target="FL_tallahassee">
+      <data key="d0">0.42778819310706007</data>
+    </edge>
+    <edge source="AL_montgomery" target="MS_jackson">
+      <data key="d0">0.3877465481211007</data>
+    </edge>
+    <edge source="AL_montgomery" target="GA_atlanta">
+      <data key="d0">0.3720943521822862</data>
+    </edge>
+    <edge source="AL_montgomery" target="FL_tampa">
+      <data key="d0">0.11625026040984413</data>
+    </edge>
+    <edge source="AL_montgomery" target="GA_augusta">
+      <data key="d0">0.34491050341437596</data>
+    </edge>
+    <edge source="AL_montgomery" target="LA_baton_rouge">
+      <data key="d0">0.277983031692396</data>
+    </edge>
+    <edge source="AL_montgomery" target="SC_columbia">
+      <data key="d0">0.36657731081585027</data>
+    </edge>
+    <edge source="AR_fort_smith" target="MO_springfield">
+      <data key="d0">0.45715112927153145</data>
+    </edge>
+    <edge source="AR_fort_smith" target="OK_tulsa">
+      <data key="d0">0.3839550276898941</data>
+    </edge>
+    <edge source="AR_fort_smith" target="TX_dallas">
+      <data key="d0">0.36605377485844226</data>
+    </edge>
+    <edge source="AR_fort_smith" target="TN_memphis">
+      <data key="d0">0.34727977439340924</data>
+    </edge>
+    <edge source="AR_fort_smith" target="TX_fort_worth">
+      <data key="d0">0.34045497614106257</data>
+    </edge>
+    <edge source="AR_fort_smith" target="AR_little_rock">
+      <data key="d0">0.16146684857382596</data>
+    </edge>
+    <edge source="AR_little_rock" target="TN_nashville">
+      <data key="d0">0.28051364308327253</data>
+    </edge>
+    <edge source="AR_little_rock" target="MS_jackson">
+      <data key="d0">0.21104752987124092</data>
+    </edge>
+    <edge source="AR_little_rock" target="TN_memphis">
+      <data key="d0">0.14704617054227254</data>
+    </edge>
+    <edge source="AR_little_rock" target="TX_dallas">
+      <data key="d0">0.12308847752729779</data>
+    </edge>
+    <edge source="AZ_phoenix" target="AZ_tucson">
+      <data key="d0">0.5390771023404081</data>
+    </edge>
+    <edge source="AZ_phoenix" target="CA_san_bernardino_county">
+      <data key="d0">0.47942099109552405</data>
+    </edge>
+    <edge source="AZ_phoenix" target="CA_riverside">
+      <data key="d0">0.4488304309441548</data>
+    </edge>
+    <edge source="AZ_phoenix" target="NV_las_vegas">
+      <data key="d0">0.4178734241541545</data>
+    </edge>
+    <edge source="AZ_phoenix" target="CA_los_angeles">
+      <data key="d0">0.3936581789379928</data>
+    </edge>
+    <edge source="AZ_phoenix" target="FL_miami">
+      <data key="d0">0.1397979960436612</data>
+    </edge>
+    <edge source="AZ_phoenix" target="HI_honolulu">
+      <data key="d0">0.07792275570143</data>
+    </edge>
+    <edge source="AZ_phoenix" target="TX_el_paso">
+      <data key="d0">0.33450732862145083</data>
+    </edge>
+    <edge source="AZ_phoenix" target="UT_st_george">
+      <data key="d0">0.291437585225424</data>
+    </edge>
+    <edge source="AZ_tucson" target="CA_san_bernardino_county">
+      <data key="d0">0.39769811255880577</data>
+    </edge>
+    <edge source="AZ_tucson" target="CA_riverside">
+      <data key="d0">0.39699715071916364</data>
+    </edge>
+    <edge source="AZ_tucson" target="CA_san_diego">
+      <data key="d0">0.37932501408037306</data>
+    </edge>
+    <edge source="AZ_tucson" target="CA_los_angeles">
+      <data key="d0">0.35183733130370254</data>
+    </edge>
+    <edge source="AZ_tucson" target="NM_navajo_lake">
+      <data key="d0">0.3230902181575961</data>
+    </edge>
+    <edge source="AZ_tucson" target="TX_el_paso">
+      <data key="d0">0.3307789989851791</data>
+    </edge>
+    <edge source="CA_anaheim" target="CA_san_diego">
+      <data key="d0">0.6600124909074273</data>
+    </edge>
+    <edge source="CA_anaheim" target="CA_los_angeles">
+      <data key="d0">0.6490768009892809</data>
+    </edge>
+    <edge source="CA_anaheim" target="CA_riverside">
+      <data key="d0">0.620439378407924</data>
+    </edge>
+    <edge source="CA_anaheim" target="CA_san_bernardino_county">
+      <data key="d0">0.5595455763499823</data>
+    </edge>
+    <edge source="CA_anaheim" target="CA_bakersfield">
+      <data key="d0">0.45008613983096574</data>
+    </edge>
+    <edge source="CA_anaheim" target="NV_las_vegas">
+      <data key="d0">0.39936992651291037</data>
+    </edge>
+    <edge source="CA_bakersfield" target="CA_los_angeles">
+      <data key="d0">0.49834896770417514</data>
+    </edge>
+    <edge source="CA_bakersfield" target="CA_riverside">
+      <data key="d0">0.4712965751503011</data>
+    </edge>
+    <edge source="CA_bakersfield" target="CA_san_diego">
+      <data key="d0">0.4686143451175147</data>
+    </edge>
+    <edge source="CA_bakersfield" target="CA_san_bernardino_county">
+      <data key="d0">0.46840227593676137</data>
+    </edge>
+    <edge source="CA_bakersfield" target="CA_sacramento">
+      <data key="d0">0.456654513072702</data>
+    </edge>
+    <edge source="CA_bakersfield" target="CA_san_francisco">
+      <data key="d0">0.34569189215992413</data>
+    </edge>
+    <edge source="CA_bakersfield" target="CA_san_jose">
+      <data key="d0">0.38196480098640423</data>
+    </edge>
+    <edge source="CA_eureka" target="OR_corvallis">
+      <data key="d0">0.4048138561527025</data>
+    </edge>
+    <edge source="CA_eureka" target="CA_san_francisco">
+      <data key="d0">0.4047213638467329</data>
+    </edge>
+    <edge source="CA_eureka" target="NV_reno">
+      <data key="d0">0.40066274295272</data>
+    </edge>
+    <edge source="CA_eureka" target="CA_san_jose">
+      <data key="d0">0.400093579958915</data>
+    </edge>
+    <edge source="CA_eureka" target="CA_sacramento">
+      <data key="d0">0.393151195648623</data>
+    </edge>
+    <edge source="CA_los_angeles" target="CA_san_diego">
+      <data key="d0">0.6841912758059857</data>
+    </edge>
+    <edge source="CA_los_angeles" target="CA_riverside">
+      <data key="d0">0.6587163283064815</data>
+    </edge>
+    <edge source="CA_los_angeles" target="CA_san_bernardino_county">
+      <data key="d0">0.6079222230798619</data>
+    </edge>
+    <edge source="CA_riverside" target="CA_san_bernardino_county">
+      <data key="d0">0.6947094447054505</data>
+    </edge>
+    <edge source="CA_riverside" target="CA_san_diego">
+      <data key="d0">0.6300933442805946</data>
+    </edge>
+    <edge source="CA_riverside" target="NV_las_vegas">
+      <data key="d0">0.46735637259566204</data>
+    </edge>
+    <edge source="CA_sacramento" target="CA_san_francisco">
+      <data key="d0">0.6409911418249332</data>
+    </edge>
+    <edge source="CA_sacramento" target="CA_san_jose">
+      <data key="d0">0.6180574395602333</data>
+    </edge>
+    <edge source="CA_sacramento" target="NV_reno">
+      <data key="d0">0.5667980669403249</data>
+    </edge>
+    <edge source="CA_sacramento" target="CA_san_diego">
+      <data key="d0">0.40125264441938785</data>
+    </edge>
+    <edge source="CA_sacramento" target="UT_salt_lake_city">
+      <data key="d0">0.34514756401525093</data>
+    </edge>
+    <edge source="CA_san_bernardino_county" target="CA_san_diego">
+      <data key="d0">0.5721946387141391</data>
+    </edge>
+    <edge source="CA_san_bernardino_county" target="NV_las_vegas">
+      <data key="d0">0.4542480954071714</data>
+    </edge>
+    <edge source="CA_san_bernardino_county" target="UT_st_george">
+      <data key="d0">0.30010412906880474</data>
+    </edge>
+    <edge source="CA_san_francisco" target="CA_san_jose">
+      <data key="d0">0.7079774303976881</data>
+    </edge>
+    <edge source="CA_san_francisco" target="NV_reno">
+      <data key="d0">0.5716760979472946</data>
+    </edge>
+    <edge source="CA_san_jose" target="NV_reno">
+      <data key="d0">0.5783838603438233</data>
+    </edge>
+    <edge source="CA_san_jose" target="HI_honolulu">
+      <data key="d0">0.09214997209452135</data>
+    </edge>
+    <edge source="CA_san_jose" target="NM_albuquerque">
+      <data key="d0">0.2133013324088111</data>
+    </edge>
+    <edge source="CA_san_jose" target="TX_harlingen">
+      <data key="d0">0.19324541136961326</data>
+    </edge>
+    <edge source="CO_colorado_springs" target="CO_denver">
+      <data key="d0">0.519750317835041</data>
+    </edge>
+    <edge source="CO_colorado_springs" target="ID_idaho_falls">
+      <data key="d0">0.2590594646895547</data>
+    </edge>
+    <edge source="CO_colorado_springs" target="UT_salt_lake_city">
+      <data key="d0">0.251185730023747</data>
+    </edge>
+    <edge source="CO_colorado_springs" target="MT_kalispell">
+      <data key="d0">0.2079191178048858</data>
+    </edge>
+    <edge source="CO_colorado_springs" target="NM_navajo_lake">
+      <data key="d0">0.1944476801019117</data>
+    </edge>
+    <edge source="CO_colorado_springs" target="WY_casper">
+      <data key="d0">0.18943984382095835</data>
+    </edge>
+    <edge source="CO_denver" target="WY_casper">
+      <data key="d0">0.3420073087622321</data>
+    </edge>
+    <edge source="CO_denver" target="SD_rapid_city">
+      <data key="d0">0.25589459066569287</data>
+    </edge>
+    <edge source="CO_denver" target="ID_idaho_falls">
+      <data key="d0">0.24927411283555426</data>
+    </edge>
+    <edge source="CO_denver" target="UT_salt_lake_city">
+      <data key="d0">0.23878083087604507</data>
+    </edge>
+    <edge source="CO_denver" target="MT_billings">
+      <data key="d0">0.2329928958853542</data>
+    </edge>
+    <edge source="CT_hartford" target="MA_boston">
+      <data key="d0">0.4981637236944631</data>
+    </edge>
+    <edge source="CT_hartford" target="MA_worcester">
+      <data key="d0">0.49236517866617613</data>
+    </edge>
+    <edge source="CT_hartford" target="NJ_edison">
+      <data key="d0">0.44689236330645504</data>
+    </edge>
+    <edge source="CT_hartford" target="NY_albany">
+      <data key="d0">0.44292826182278994</data>
+    </edge>
+    <edge source="CT_hartford" target="NY_new_york_city">
+      <data key="d0">0.4276437080109786</data>
+    </edge>
+    <edge source="DC_washington" target="MD_baltimore">
+      <data key="d0">0.7916188300071184</data>
+    </edge>
+    <edge source="DC_washington" target="PA_philadelphia">
+      <data key="d0">0.6939369093840796</data>
+    </edge>
+    <edge source="DC_washington" target="VA_richmond">
+      <data key="d0">0.6774086151862246</data>
+    </edge>
+    <edge source="DC_washington" target="NJ_edison">
+      <data key="d0">0.566554889212143</data>
+    </edge>
+    <edge source="DC_washington" target="NY_new_york_city">
+      <data key="d0">0.558824626837329</data>
+    </edge>
+    <edge source="DC_washington" target="NC_greensboro">
+      <data key="d0">0.34661924770954655</data>
+    </edge>
+    <edge source="DC_washington" target="PA_bloomsburg">
+      <data key="d0">0.5314240840911544</data>
+    </edge>
+    <edge source="DC_washington" target="VA_harrisonburg">
+      <data key="d0">0.46031555648875466</data>
+    </edge>
+    <edge source="DC_washington" target="VA_virginia_beach">
+      <data key="d0">0.28583189037808016</data>
+    </edge>
+    <edge source="FL_jacksonville" target="NC_wilmington">
+      <data key="d0">0.4734250377337107</data>
+    </edge>
+    <edge source="FL_jacksonville" target="FL_orlando">
+      <data key="d0">0.40252333009199054</data>
+    </edge>
+    <edge source="FL_jacksonville" target="SC_columbia">
+      <data key="d0">0.2634667157911652</data>
+    </edge>
+    <edge source="FL_jacksonville" target="FL_tallahassee">
+      <data key="d0">0.25718438128557297</data>
+    </edge>
+    <edge source="FL_jacksonville" target="FL_miami">
+      <data key="d0">0.19347688486553666</data>
+    </edge>
+    <edge source="FL_jacksonville" target="HI_honolulu">
+      <data key="d0">0.10849398948426771</data>
+    </edge>
+    <edge source="FL_miami" target="FL_orlando">
+      <data key="d0">0.206931065677051</data>
+    </edge>
+    <edge source="FL_miami" target="NV_las_vegas">
+      <data key="d0">0.14116508332070965</data>
+    </edge>
+    <edge source="FL_miami" target="TX_el_paso">
+      <data key="d0">0.11438313785097041</data>
+    </edge>
+    <edge source="FL_orlando" target="NC_wilmington">
+      <data key="d0">0.2196932199917352</data>
+    </edge>
+    <edge source="FL_orlando" target="FL_tallahassee">
+      <data key="d0">0.19517940973335396</data>
+    </edge>
+    <edge source="FL_orlando" target="FL_tampa">
+      <data key="d0">0.1748851026293097</data>
+    </edge>
+    <edge source="FL_orlando" target="HI_honolulu">
+      <data key="d0">0.07765799776377459</data>
+    </edge>
+    <edge source="FL_tallahassee" target="SC_columbia">
+      <data key="d0">0.29761394764963733</data>
+    </edge>
+    <edge source="FL_tallahassee" target="FL_tampa">
+      <data key="d0">0.2702628802270506</data>
+    </edge>
+    <edge source="FL_tallahassee" target="GA_augusta">
+      <data key="d0">0.2640340945711114</data>
+    </edge>
+    <edge source="FL_tampa" target="GA_augusta">
+      <data key="d0">0.1755280765387253</data>
+    </edge>
+    <edge source="FL_tampa" target="SC_columbia">
+      <data key="d0">0.12164878232248197</data>
+    </edge>
+    <edge source="GA_atlanta" target="NC_charlotte">
+      <data key="d0">0.45341752087215964</data>
+    </edge>
+    <edge source="GA_atlanta" target="GA_augusta">
+      <data key="d0">0.39415143056517177</data>
+    </edge>
+    <edge source="GA_atlanta" target="TN_knoxville">
+      <data key="d0">0.3610046818720098</data>
+    </edge>
+    <edge source="GA_augusta" target="SC_columbia">
+      <data key="d0">0.5646437000450727</data>
+    </edge>
+    <edge source="GA_augusta" target="NC_charlotte">
+      <data key="d0">0.44533714280663966</data>
+    </edge>
+    <edge source="GA_augusta" target="NC_raleigh">
+      <data key="d0">0.3777382387247772</data>
+    </edge>
+    <edge source="GA_augusta" target="NC_wilmington">
+      <data key="d0">0.25893501721977125</data>
+    </edge>
+    <edge source="HI_honolulu" target="NM_navajo_lake">
+      <data key="d0">0.08268884388896569</data>
+    </edge>
+    <edge source="HI_honolulu" target="NY_yaphank">
+      <data key="d0">0.06428641607861893</data>
+    </edge>
+    <edge source="IA_des_moines" target="NE_omaha">
+      <data key="d0">0.6003985668550318</data>
+    </edge>
+    <edge source="IA_des_moines" target="IA_mason_city">
+      <data key="d0">0.5772579552403954</data>
+    </edge>
+    <edge source="IA_des_moines" target="NE_lincoln">
+      <data key="d0">0.5405431527800605</data>
+    </edge>
+    <edge source="IA_des_moines" target="WI_la_crosse">
+      <data key="d0">0.4768863802494644</data>
+    </edge>
+    <edge source="IA_des_moines" target="WI_madison">
+      <data key="d0">0.469901774931845</data>
+    </edge>
+    <edge source="IA_des_moines" target="KS_kansas_city">
+      <data key="d0">0.40343982489616226</data>
+    </edge>
+    <edge source="IA_mason_city" target="WI_la_crosse">
+      <data key="d0">0.627432670864349</data>
+    </edge>
+    <edge source="IA_mason_city" target="MN_st_paul">
+      <data key="d0">0.6221035564955104</data>
+    </edge>
+    <edge source="IA_mason_city" target="WI_madison">
+      <data key="d0">0.5658269631294496</data>
+    </edge>
+    <edge source="IA_mason_city" target="MN_duluth">
+      <data key="d0">0.5032499974562707</data>
+    </edge>
+    <edge source="IA_mason_city" target="NE_lincoln">
+      <data key="d0">0.44092967987399106</data>
+    </edge>
+    <edge source="IA_mason_city" target="NE_omaha">
+      <data key="d0">0.5030299902342185</data>
+    </edge>
+    <edge source="ID_boise" target="ID_idaho_falls">
+      <data key="d0">0.5715659869375065</data>
+    </edge>
+    <edge source="ID_boise" target="UT_salt_lake_city">
+      <data key="d0">0.5059953477567523</data>
+    </edge>
+    <edge source="ID_boise" target="NV_reno">
+      <data key="d0">0.47041274875455413</data>
+    </edge>
+    <edge source="ID_boise" target="WA_spokane">
+      <data key="d0">0.4213083521940312</data>
+    </edge>
+    <edge source="ID_boise" target="OR_corvallis">
+      <data key="d0">0.4057265825324793</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="UT_salt_lake_city">
+      <data key="d0">0.5023181184240709</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="WA_richland">
+      <data key="d0">0.4484658781671548</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="WA_spokane">
+      <data key="d0">0.44154339400432485</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="MT_kalispell">
+      <data key="d0">0.42418947159677106</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="MT_billings">
+      <data key="d0">0.2616029998925627</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="NM_navajo_lake">
+      <data key="d0">0.3531524498345575</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="TX_amarillo">
+      <data key="d0">0.1959004847384795</data>
+    </edge>
+    <edge source="ID_idaho_falls" target="WY_casper">
+      <data key="d0">0.22528325057523813</data>
+    </edge>
+    <edge source="IL_aurora" target="IL_chicago">
+      <data key="d0">0.706874268968557</data>
+    </edge>
+    <edge source="IL_aurora" target="WI_milwaukee">
+      <data key="d0">0.6550444386415325</data>
+    </edge>
+    <edge source="IL_aurora" target="WI_madison">
+      <data key="d0">0.6278397601778433</data>
+    </edge>
+    <edge source="IL_aurora" target="MI_grand_rapids">
+      <data key="d0">0.5789856175073</data>
+    </edge>
+    <edge source="IL_aurora" target="IL_champaign">
+      <data key="d0">0.5074807152541231</data>
+    </edge>
+    <edge source="IL_champaign" target="IN_indianapolis">
+      <data key="d0">0.6486397872830628</data>
+    </edge>
+    <edge source="IL_champaign" target="IN_fort_wayne">
+      <data key="d0">0.5554025271323294</data>
+    </edge>
+    <edge source="IL_champaign" target="IL_chicago">
+      <data key="d0">0.5474225820190842</data>
+    </edge>
+    <edge source="IL_champaign" target="OH_toledo">
+      <data key="d0">0.4572275992158253</data>
+    </edge>
+    <edge source="IL_champaign" target="MO_jefferson_city">
+      <data key="d0">0.3955666080182211</data>
+    </edge>
+    <edge source="IL_chicago" target="WI_milwaukee">
+      <data key="d0">0.736640705199496</data>
+    </edge>
+    <edge source="IL_chicago" target="WI_madison">
+      <data key="d0">0.6902732402667442</data>
+    </edge>
+    <edge source="IL_chicago" target="MI_grand_rapids">
+      <data key="d0">0.6772200553129277</data>
+    </edge>
+    <edge source="IL_chicago" target="OH_toledo">
+      <data key="d0">0.6184828974121721</data>
+    </edge>
+    <edge source="IL_chicago" target="MI_bay_city">
+      <data key="d0">0.5971299372779636</data>
+    </edge>
+    <edge source="IL_chicago" target="WI_la_crosse">
+      <data key="d0">0.5112523744077071</data>
+    </edge>
+    <edge source="IN_fort_wayne" target="OH_toledo">
+      <data key="d0">0.6505603351969852</data>
+    </edge>
+    <edge source="IN_fort_wayne" target="MI_detroit">
+      <data key="d0">0.6040227490730959</data>
+    </edge>
+    <edge source="IN_fort_wayne" target="IN_indianapolis">
+      <data key="d0">0.5654192929286724</data>
+    </edge>
+    <edge source="IN_fort_wayne" target="MI_grand_rapids">
+      <data key="d0">0.5427018510961436</data>
+    </edge>
+    <edge source="IN_fort_wayne" target="OH_columbus">
+      <data key="d0">0.5314203877609984</data>
+    </edge>
+    <edge source="IN_indianapolis" target="OH_cincinnati">
+      <data key="d0">0.64342384858048</data>
+    </edge>
+    <edge source="IN_indianapolis" target="KY_louisville">
+      <data key="d0">0.5308587257852188</data>
+    </edge>
+    <edge source="IN_indianapolis" target="OH_columbus">
+      <data key="d0">0.5125745801317978</data>
+    </edge>
+    <edge source="IN_indianapolis" target="KY_lexington">
+      <data key="d0">0.4677342534111842</data>
+    </edge>
+    <edge source="IN_indianapolis" target="KY_paducah">
+      <data key="d0">0.46191188506755</data>
+    </edge>
+    <edge source="KS_kansas_city" target="MO_jefferson_city">
+      <data key="d0">0.5091552543545447</data>
+    </edge>
+    <edge source="KS_kansas_city" target="KS_wichita">
+      <data key="d0">0.4897429500932888</data>
+    </edge>
+    <edge source="KS_kansas_city" target="NE_lincoln">
+      <data key="d0">0.36618011070736745</data>
+    </edge>
+    <edge source="KS_kansas_city" target="NE_omaha">
+      <data key="d0">0.3543371304742546</data>
+    </edge>
+    <edge source="KS_wichita" target="OK_oklahoma_city">
+      <data key="d0">0.448175411062945</data>
+    </edge>
+    <edge source="KS_wichita" target="OK_tulsa">
+      <data key="d0">0.4106507829605146</data>
+    </edge>
+    <edge source="KS_wichita" target="NE_lincoln">
+      <data key="d0">0.3839488768284585</data>
+    </edge>
+    <edge source="KS_wichita" target="MO_jefferson_city">
+      <data key="d0">0.36443988220539014</data>
+    </edge>
+    <edge source="KS_wichita" target="TX_amarillo">
+      <data key="d0">0.2136007325201174</data>
+    </edge>
+    <edge source="KY_lexington" target="KY_louisville">
+      <data key="d0">0.6145288489218902</data>
+    </edge>
+    <edge source="KY_lexington" target="OH_cincinnati">
+      <data key="d0">0.588658048606244</data>
+    </edge>
+    <edge source="KY_lexington" target="TN_nashville">
+      <data key="d0">0.48375730612485474</data>
+    </edge>
+    <edge source="KY_lexington" target="KY_paducah">
+      <data key="d0">0.4726517969922747</data>
+    </edge>
+    <edge source="KY_lexington" target="TN_knoxville">
+      <data key="d0">0.3383190476021719</data>
+    </edge>
+    <edge source="KY_lexington" target="TN_memphis">
+      <data key="d0">0.3699634474754657</data>
+    </edge>
+    <edge source="KY_lexington" target="WV_charleston">
+      <data key="d0">0.42146463202587514</data>
+    </edge>
+    <edge source="KY_louisville" target="KY_paducah">
+      <data key="d0">0.603031817161425</data>
+    </edge>
+    <edge source="KY_louisville" target="OH_cincinnati">
+      <data key="d0">0.5540052992927814</data>
+    </edge>
+    <edge source="KY_louisville" target="OH_columbus">
+      <data key="d0">0.4683827923278187</data>
+    </edge>
+    <edge source="KY_louisville" target="WV_charleston">
+      <data key="d0">0.4061459552604809</data>
+    </edge>
+    <edge source="KY_paducah" target="TN_nashville">
+      <data key="d0">0.5290179696912598</data>
+    </edge>
+    <edge source="KY_paducah" target="OH_cincinnati">
+      <data key="d0">0.462212112217024</data>
+    </edge>
+    <edge source="KY_paducah" target="MO_jefferson_city">
+      <data key="d0">0.392845393334835</data>
+    </edge>
+    <edge source="KY_paducah" target="TN_memphis">
+      <data key="d0">0.41747918918682914</data>
+    </edge>
+    <edge source="LA_baton_rouge" target="MS_jackson">
+      <data key="d0">0.40994219322778835</data>
+    </edge>
+    <edge source="LA_baton_rouge" target="TX_houston">
+      <data key="d0">0.38115269059640866</data>
+    </edge>
+    <edge source="LA_baton_rouge" target="TX_corpus_christi">
+      <data key="d0">0.24613852111153778</data>
+    </edge>
+    <edge source="LA_baton_rouge" target="TX_harlingen">
+      <data key="d0">0.20371981857995441</data>
+    </edge>
+    <edge source="MA_boston" target="MA_worcester">
+      <data key="d0">0.5506096449249159</data>
+    </edge>
+    <edge source="MA_boston" target="NY_albany">
+      <data key="d0">0.5505155483342176</data>
+    </edge>
+    <edge source="MA_boston" target="NY_new_york_city">
+      <data key="d0">0.545074699429181</data>
+    </edge>
+    <edge source="MA_boston" target="PA_philadelphia">
+      <data key="d0">0.5335667711967687</data>
+    </edge>
+    <edge source="MA_boston" target="NJ_edison">
+      <data key="d0">0.5098428573888152</data>
+    </edge>
+    <edge source="MA_boston" target="ME_orono">
+      <data key="d0">0.32423408292235734</data>
+    </edge>
+    <edge source="MA_boston" target="NH_portsmouth">
+      <data key="d0">0.4643320039766209</data>
+    </edge>
+    <edge source="MA_worcester" target="NH_concord">
+      <data key="d0">0.5870549769786211</data>
+    </edge>
+    <edge source="MA_worcester" target="NY_albany">
+      <data key="d0">0.5464404053833121</data>
+    </edge>
+    <edge source="MA_worcester" target="NH_portsmouth">
+      <data key="d0">0.5284783204158893</data>
+    </edge>
+    <edge source="MA_worcester" target="ME_portland">
+      <data key="d0">0.48730455669047623</data>
+    </edge>
+    <edge source="MD_baltimore" target="PA_philadelphia">
+      <data key="d0">0.7414919255581349</data>
+    </edge>
+    <edge source="MD_baltimore" target="VA_richmond">
+      <data key="d0">0.6166449280556943</data>
+    </edge>
+    <edge source="MD_baltimore" target="PA_bloomsburg">
+      <data key="d0">0.6032968876866733</data>
+    </edge>
+    <edge source="MD_baltimore" target="NJ_edison">
+      <data key="d0">0.5946387567576783</data>
+    </edge>
+    <edge source="MD_baltimore" target="NY_new_york_city">
+      <data key="d0">0.5764991797440046</data>
+    </edge>
+    <edge source="MD_baltimore" target="VA_harrisonburg">
+      <data key="d0">0.4118315531098692</data>
+    </edge>
+    <edge source="ME_orono" target="NH_concord">
+      <data key="d0">0.5461083000462148</data>
+    </edge>
+    <edge source="ME_orono" target="VT_burlington">
+      <data key="d0">0.412018183634418</data>
+    </edge>
+    <edge source="ME_orono" target="ME_portland">
+      <data key="d0">0.381430008889325</data>
+    </edge>
+    <edge source="ME_orono" target="NH_portsmouth">
+      <data key="d0">0.3311226443016774</data>
+    </edge>
+    <edge source="ME_portland" target="NH_concord">
+      <data key="d0">0.6725376194579604</data>
+    </edge>
+    <edge source="ME_portland" target="NH_portsmouth">
+      <data key="d0">0.480633576329658</data>
+    </edge>
+    <edge source="ME_portland" target="NY_albany">
+      <data key="d0">0.4551460339799536</data>
+    </edge>
+    <edge source="ME_portland" target="VT_burlington">
+      <data key="d0">0.4167299034951242</data>
+    </edge>
+    <edge source="MI_bay_city" target="MI_grand_rapids">
+      <data key="d0">0.7271395254636057</data>
+    </edge>
+    <edge source="MI_bay_city" target="MI_detroit">
+      <data key="d0">0.6976063410289505</data>
+    </edge>
+    <edge source="MI_bay_city" target="OH_toledo">
+      <data key="d0">0.6405535999698431</data>
+    </edge>
+    <edge source="MI_bay_city" target="WI_milwaukee">
+      <data key="d0">0.6382364825227294</data>
+    </edge>
+    <edge source="MI_bay_city" target="NY_lockport">
+      <data key="d0">0.5149274405199776</data>
+    </edge>
+    <edge source="MI_detroit" target="OH_toledo">
+      <data key="d0">0.7694102827385234</data>
+    </edge>
+    <edge source="MI_detroit" target="MI_grand_rapids">
+      <data key="d0">0.6720828499494143</data>
+    </edge>
+    <edge source="MI_detroit" target="OH_cleveland">
+      <data key="d0">0.634438599112684</data>
+    </edge>
+    <edge source="MI_detroit" target="NY_lockport">
+      <data key="d0">0.5566511790447323</data>
+    </edge>
+    <edge source="MI_detroit" target="PA_pittsburgh">
+      <data key="d0">0.4832691221464924</data>
+    </edge>
+    <edge source="MI_grand_rapids" target="WI_milwaukee">
+      <data key="d0">0.7119259006789411</data>
+    </edge>
+    <edge source="MI_grand_rapids" target="WI_madison">
+      <data key="d0">0.6242253258648947</data>
+    </edge>
+    <edge source="MN_duluth" target="MN_st_paul">
+      <data key="d0">0.6319923161364814</data>
+    </edge>
+    <edge source="MN_duluth" target="WI_shawano">
+      <data key="d0">0.5088584306274381</data>
+    </edge>
+    <edge source="MN_duluth" target="WI_la_crosse">
+      <data key="d0">0.4717647633073678</data>
+    </edge>
+    <edge source="MN_duluth" target="WI_madison">
+      <data key="d0">0.4476874683130685</data>
+    </edge>
+    <edge source="MN_st_paul" target="WI_la_crosse">
+      <data key="d0">0.5646036348895467</data>
+    </edge>
+    <edge source="MN_st_paul" target="WI_madison">
+      <data key="d0">0.5356885475048563</data>
+    </edge>
+    <edge source="MN_st_paul" target="WI_shawano">
+      <data key="d0">0.5206958712873553</data>
+    </edge>
+    <edge source="MN_st_paul" target="ND_bismarck">
+      <data key="d0">0.2504571242666554</data>
+    </edge>
+    <edge source="MN_st_paul" target="NE_omaha">
+      <data key="d0">0.388490177440449</data>
+    </edge>
+    <edge source="MN_st_paul" target="SD_pierre">
+      <data key="d0">0.2785123900456302</data>
+    </edge>
+    <edge source="MO_jefferson_city" target="MO_springfield">
+      <data key="d0">0.5258604212873292</data>
+    </edge>
+    <edge source="MO_jefferson_city" target="NY_yaphank">
+      <data key="d0">0.06552293662763466</data>
+    </edge>
+    <edge source="MO_springfield" target="OK_tulsa">
+      <data key="d0">0.3921223018506094</data>
+    </edge>
+    <edge source="MO_springfield" target="OK_oklahoma_city">
+      <data key="d0">0.3813584034183412</data>
+    </edge>
+    <edge source="MO_springfield" target="TN_memphis">
+      <data key="d0">0.3393175101405355</data>
+    </edge>
+    <edge source="MS_jackson" target="TN_nashville">
+      <data key="d0">0.32521953557551675</data>
+    </edge>
+    <edge source="MS_jackson" target="TX_houston">
+      <data key="d0">0.3218308942965742</data>
+    </edge>
+    <edge source="MT_billings" target="SD_rapid_city">
+      <data key="d0">0.4110264216276062</data>
+    </edge>
+    <edge source="MT_billings" target="MT_kalispell">
+      <data key="d0">0.3662361949476186</data>
+    </edge>
+    <edge source="MT_billings" target="WY_casper">
+      <data key="d0">0.3123676474858998</data>
+    </edge>
+    <edge source="MT_kalispell" target="WA_spokane">
+      <data key="d0">0.5812245290946152</data>
+    </edge>
+    <edge source="MT_kalispell" target="WA_richland">
+      <data key="d0">0.47587201103935745</data>
+    </edge>
+    <edge source="MT_kalispell" target="WA_ellensburg">
+      <data key="d0">0.4257295937252353</data>
+    </edge>
+    <edge source="MT_kalispell" target="OR_portland">
+      <data key="d0">0.3934198654348444</data>
+    </edge>
+    <edge source="NC_charlotte" target="NC_greensboro">
+      <data key="d0">0.5491873710191293</data>
+    </edge>
+    <edge source="NC_charlotte" target="SC_columbia">
+      <data key="d0">0.536164072735678</data>
+    </edge>
+    <edge source="NC_charlotte" target="NC_raleigh">
+      <data key="d0">0.3965073780637103</data>
+    </edge>
+    <edge source="NC_charlotte" target="NC_wilmington">
+      <data key="d0">0.37412319233143954</data>
+    </edge>
+    <edge source="NC_charlotte" target="VA_virginia_beach">
+      <data key="d0">0.32879484312639756</data>
+    </edge>
+    <edge source="NC_greensboro" target="VA_richmond">
+      <data key="d0">0.41458821671964113</data>
+    </edge>
+    <edge source="NC_greensboro" target="NC_raleigh">
+      <data key="d0">0.40791905103049764</data>
+    </edge>
+    <edge source="NC_greensboro" target="VA_harrisonburg">
+      <data key="d0">0.34094330789296007</data>
+    </edge>
+    <edge source="NC_raleigh" target="VA_virginia_beach">
+      <data key="d0">0.43131697515088724</data>
+    </edge>
+    <edge source="NC_raleigh" target="SC_columbia">
+      <data key="d0">0.4190842979217486</data>
+    </edge>
+    <edge source="NC_raleigh" target="VA_richmond">
+      <data key="d0">0.4159752508390432</data>
+    </edge>
+    <edge source="NC_wilmington" target="SC_columbia">
+      <data key="d0">0.3980627551515869</data>
+    </edge>
+    <edge source="NC_wilmington" target="VA_virginia_beach">
+      <data key="d0">0.28494932519841726</data>
+    </edge>
+    <edge source="ND_bismarck" target="SD_pierre">
+      <data key="d0">0.5057328977533659</data>
+    </edge>
+    <edge source="ND_bismarck" target="NE_lincoln">
+      <data key="d0">0.30925767562307144</data>
+    </edge>
+    <edge source="ND_bismarck" target="NE_omaha">
+      <data key="d0">0.2392129993867949</data>
+    </edge>
+    <edge source="ND_bismarck" target="SD_rapid_city">
+      <data key="d0">0.21998116479420568</data>
+    </edge>
+    <edge source="NE_lincoln" target="NE_omaha">
+      <data key="d0">0.7246273636163185</data>
+    </edge>
+    <edge source="NE_lincoln" target="SD_pierre">
+      <data key="d0">0.36229795014073146</data>
+    </edge>
+    <edge source="NE_omaha" target="WI_la_crosse">
+      <data key="d0">0.37248834671519787</data>
+    </edge>
+    <edge source="NE_omaha" target="SD_pierre">
+      <data key="d0">0.3374987536053859</data>
+    </edge>
+    <edge source="NH_concord" target="NY_albany">
+      <data key="d0">0.5974042512313431</data>
+    </edge>
+    <edge source="NH_concord" target="NH_portsmouth">
+      <data key="d0">0.5945610041558717</data>
+    </edge>
+    <edge source="NH_concord" target="VT_burlington">
+      <data key="d0">0.5719514389880427</data>
+    </edge>
+    <edge source="NH_portsmouth" target="NY_albany">
+      <data key="d0">0.38791969203565674</data>
+    </edge>
+    <edge source="NJ_edison" target="PA_philadelphia">
+      <data key="d0">0.7468598449617967</data>
+    </edge>
+    <edge source="NJ_edison" target="NY_new_york_city">
+      <data key="d0">0.7448881077561366</data>
+    </edge>
+    <edge source="NJ_edison" target="PA_bloomsburg">
+      <data key="d0">0.5561837957771822</data>
+    </edge>
+    <edge source="NM_albuquerque" target="NM_navajo_lake">
+      <data key="d0">0.297280227490566</data>
+    </edge>
+    <edge source="NM_albuquerque" target="TX_el_paso">
+      <data key="d0">0.2485347416903818</data>
+    </edge>
+    <edge source="NM_albuquerque" target="NM_carlsbad">
+      <data key="d0">0.24371812534441867</data>
+    </edge>
+    <edge source="NM_albuquerque" target="NV_las_vegas">
+      <data key="d0">0.23961569711058303</data>
+    </edge>
+    <edge source="NM_carlsbad" target="TX_el_paso">
+      <data key="d0">0.36466583600976615</data>
+    </edge>
+    <edge source="NM_carlsbad" target="TX_lubbock">
+      <data key="d0">0.27008208382899684</data>
+    </edge>
+    <edge source="NM_carlsbad" target="NM_navajo_lake">
+      <data key="d0">0.2608389244910398</data>
+    </edge>
+    <edge source="NM_carlsbad" target="NV_las_vegas">
+      <data key="d0">0.24034564941302353</data>
+    </edge>
+    <edge source="NM_carlsbad" target="TX_amarillo">
+      <data key="d0">0.20894512794420006</data>
+    </edge>
+    <edge source="NM_navajo_lake" target="UT_salt_lake_city">
+      <data key="d0">0.3747523356841307</data>
+    </edge>
+    <edge source="NM_navajo_lake" target="NV_reno">
+      <data key="d0">0.3422191598889761</data>
+    </edge>
+    <edge source="NM_navajo_lake" target="UT_st_george">
+      <data key="d0">0.3255523266187326</data>
+    </edge>
+    <edge source="NM_navajo_lake" target="TX_amarillo">
+      <data key="d0">0.2100456697982119</data>
+    </edge>
+    <edge source="NM_navajo_lake" target="TX_el_paso">
+      <data key="d0">0.288720393026112</data>
+    </edge>
+    <edge source="NV_las_vegas" target="UT_st_george">
+      <data key="d0">0.43655089411170295</data>
+    </edge>
+    <edge source="NV_reno" target="OR_corvallis">
+      <data key="d0">0.4492924338984862</data>
+    </edge>
+    <edge source="NV_reno" target="UT_salt_lake_city">
+      <data key="d0">0.4296071803871071</data>
+    </edge>
+    <edge source="NY_albany" target="NY_syracuse">
+      <data key="d0">0.6400666067206886</data>
+    </edge>
+    <edge source="NY_albany" target="VT_burlington">
+      <data key="d0">0.5961650858362897</data>
+    </edge>
+    <edge source="NY_albany" target="NY_new_york_city">
+      <data key="d0">0.5490610716991161</data>
+    </edge>
+    <edge source="NY_lockport" target="NY_syracuse">
+      <data key="d0">0.6646925773632572</data>
+    </edge>
+    <edge source="NY_lockport" target="OH_cleveland">
+      <data key="d0">0.6275351359262453</data>
+    </edge>
+    <edge source="NY_lockport" target="OH_toledo">
+      <data key="d0">0.5135204017309852</data>
+    </edge>
+    <edge source="NY_lockport" target="VT_burlington">
+      <data key="d0">0.47510457366174275</data>
+    </edge>
+    <edge source="NY_new_york_city" target="PA_philadelphia">
+      <data key="d0">0.679027664936757</data>
+    </edge>
+    <edge source="NY_new_york_city" target="VA_richmond">
+      <data key="d0">0.4425999942021131</data>
+    </edge>
+    <edge source="NY_syracuse" target="VT_burlington">
+      <data key="d0">0.5851462854768184</data>
+    </edge>
+    <edge source="NY_syracuse" target="PA_bloomsburg">
+      <data key="d0">0.5349520762724275</data>
+    </edge>
+    <edge source="NY_syracuse" target="OH_cleveland">
+      <data key="d0">0.4744134675225185</data>
+    </edge>
+    <edge source="NY_yaphank" target="TX_lubbock">
+      <data key="d0">0.054315537878851586</data>
+    </edge>
+    <edge source="NY_yaphank" target="OK_oklahoma_city">
+      <data key="d0">0.05261901983917294</data>
+    </edge>
+    <edge source="OH_cincinnati" target="OH_columbus">
+      <data key="d0">0.6120221321123834</data>
+    </edge>
+    <edge source="OH_cincinnati" target="PA_pittsburgh">
+      <data key="d0">0.4741954611467226</data>
+    </edge>
+    <edge source="OH_cleveland" target="OH_toledo">
+      <data key="d0">0.6909894469977373</data>
+    </edge>
+    <edge source="OH_cleveland" target="OH_columbus">
+      <data key="d0">0.5965871560452128</data>
+    </edge>
+    <edge source="OH_cleveland" target="PA_pittsburgh">
+      <data key="d0">0.5615179851301481</data>
+    </edge>
+    <edge source="OH_columbus" target="PA_pittsburgh">
+      <data key="d0">0.5668402137236577</data>
+    </edge>
+    <edge source="OH_columbus" target="OH_toledo">
+      <data key="d0">0.5462052144970886</data>
+    </edge>
+    <edge source="OH_columbus" target="WV_charleston">
+      <data key="d0">0.39641106865210757</data>
+    </edge>
+    <edge source="OH_toledo" target="PA_pittsburgh">
+      <data key="d0">0.531413305581584</data>
+    </edge>
+    <edge source="OK_oklahoma_city" target="OK_tulsa">
+      <data key="d0">0.4704383907894562</data>
+    </edge>
+    <edge source="OK_oklahoma_city" target="TX_dallas">
+      <data key="d0">0.4175953017036437</data>
+    </edge>
+    <edge source="OK_oklahoma_city" target="TX_fort_worth">
+      <data key="d0">0.3634410923637983</data>
+    </edge>
+    <edge source="OK_tulsa" target="TX_dallas">
+      <data key="d0">0.3608806400213026</data>
+    </edge>
+    <edge source="OK_tulsa" target="TX_fort_worth">
+      <data key="d0">0.34369680279696496</data>
+    </edge>
+    <edge source="OR_corvallis" target="OR_portland">
+      <data key="d0">0.7180485511689058</data>
+    </edge>
+    <edge source="OR_corvallis" target="WA_richland">
+      <data key="d0">0.528711545624129</data>
+    </edge>
+    <edge source="OR_corvallis" target="WA_spokane">
+      <data key="d0">0.4890612295080872</data>
+    </edge>
+    <edge source="OR_corvallis" target="WA_ellensburg">
+      <data key="d0">0.42945063084053026</data>
+    </edge>
+    <edge source="OR_corvallis" target="WA_olympia">
+      <data key="d0">0.36704847728112555</data>
+    </edge>
+    <edge source="OR_corvallis" target="WA_seattle">
+      <data key="d0">0.35801922115492346</data>
+    </edge>
+    <edge source="OR_portland" target="WA_olympia">
+      <data key="d0">0.7219864494773974</data>
+    </edge>
+    <edge source="OR_portland" target="WA_richland">
+      <data key="d0">0.6014959232058429</data>
+    </edge>
+    <edge source="OR_portland" target="WA_ellensburg">
+      <data key="d0">0.5644837606296561</data>
+    </edge>
+    <edge source="OR_portland" target="WA_spokane">
+      <data key="d0">0.5212193993792634</data>
+    </edge>
+    <edge source="OR_portland" target="WA_seattle">
+      <data key="d0">0.4657344117040762</data>
+    </edge>
+    <edge source="PA_bloomsburg" target="PA_philadelphia">
+      <data key="d0">0.6053087510586894</data>
+    </edge>
+    <edge source="PA_philadelphia" target="VA_richmond">
+      <data key="d0">0.5382345123418508</data>
+    </edge>
+    <edge source="PA_pittsburgh" target="WV_charleston">
+      <data key="d0">0.4923482826304985</data>
+    </edge>
+    <edge source="PA_pittsburgh" target="VA_harrisonburg">
+      <data key="d0">0.4472640386093165</data>
+    </edge>
+    <edge source="SC_columbia" target="VA_virginia_beach">
+      <data key="d0">0.3580959235749999</data>
+    </edge>
+    <edge source="SD_pierre" target="SD_rapid_city">
+      <data key="d0">0.2863227945935436</data>
+    </edge>
+    <edge source="SD_rapid_city" target="WY_casper">
+      <data key="d0">0.3499151664408922</data>
+    </edge>
+    <edge source="TN_knoxville" target="TN_nashville">
+      <data key="d0">0.4889994145394752</data>
+    </edge>
+    <edge source="TN_knoxville" target="WV_charleston">
+      <data key="d0">0.3950992716996049</data>
+    </edge>
+    <edge source="TN_knoxville" target="VA_harrisonburg">
+      <data key="d0">0.3367730441806733</data>
+    </edge>
+    <edge source="TN_memphis" target="TN_nashville">
+      <data key="d0">0.5537450046716851</data>
+    </edge>
+    <edge source="TX_amarillo" target="TX_lubbock">
+      <data key="d0">0.47738968570914314</data>
+    </edge>
+    <edge source="TX_austin" target="TX_san_antonio">
+      <data key="d0">0.5578400840764175</data>
+    </edge>
+    <edge source="TX_austin" target="TX_houston">
+      <data key="d0">0.3821594838414286</data>
+    </edge>
+    <edge source="TX_austin" target="TX_fort_worth">
+      <data key="d0">0.36955498004369286</data>
+    </edge>
+    <edge source="TX_austin" target="TX_corpus_christi">
+      <data key="d0">0.3545096937047404</data>
+    </edge>
+    <edge source="TX_austin" target="TX_dallas">
+      <data key="d0">0.3042958759430553</data>
+    </edge>
+    <edge source="TX_austin" target="TX_san_angelo">
+      <data key="d0">0.2960199387321689</data>
+    </edge>
+    <edge source="TX_corpus_christi" target="TX_harlingen">
+      <data key="d0">0.5511610428723065</data>
+    </edge>
+    <edge source="TX_corpus_christi" target="TX_san_antonio">
+      <data key="d0">0.4823458771842825</data>
+    </edge>
+    <edge source="TX_corpus_christi" target="TX_houston">
+      <data key="d0">0.43566821220482005</data>
+    </edge>
+    <edge source="TX_dallas" target="TX_fort_worth">
+      <data key="d0">0.7295291090558621</data>
+    </edge>
+    <edge source="TX_dallas" target="TX_san_angelo">
+      <data key="d0">0.38474085715151</data>
+    </edge>
+    <edge source="TX_dallas" target="TX_lubbock">
+      <data key="d0">0.23117274802522142</data>
+    </edge>
+    <edge source="TX_dallas" target="TX_san_antonio">
+      <data key="d0">0.3288292983276745</data>
+    </edge>
+    <edge source="TX_fort_worth" target="TX_san_angelo">
+      <data key="d0">0.40052273008606404</data>
+    </edge>
+    <edge source="TX_fort_worth" target="TX_lubbock">
+      <data key="d0">0.2278553401190285</data>
+    </edge>
+    <edge source="TX_harlingen" target="TX_houston">
+      <data key="d0">0.3088264139238718</data>
+    </edge>
+    <edge source="TX_harlingen" target="TX_san_antonio">
+      <data key="d0">0.2884225427513188</data>
+    </edge>
+    <edge source="TX_houston" target="TX_san_antonio">
+      <data key="d0">0.3970474248457396</data>
+    </edge>
+    <edge source="TX_lubbock" target="TX_san_angelo">
+      <data key="d0">0.2781069863806183</data>
+    </edge>
+    <edge source="TX_san_angelo" target="TX_san_antonio">
+      <data key="d0">0.3202810624587163</data>
+    </edge>
+    <edge source="UT_salt_lake_city" target="UT_st_george">
+      <data key="d0">0.3010884793923931</data>
+    </edge>
+    <edge source="VA_harrisonburg" target="WV_charleston">
+      <data key="d0">0.4938761339840019</data>
+    </edge>
+    <edge source="VA_harrisonburg" target="VA_richmond">
+      <data key="d0">0.4712060456598497</data>
+    </edge>
+    <edge source="VA_richmond" target="VA_virginia_beach">
+      <data key="d0">0.406833254902109</data>
+    </edge>
+    <edge source="WA_ellensburg" target="WA_richland">
+      <data key="d0">0.6498341019326154</data>
+    </edge>
+    <edge source="WA_ellensburg" target="WA_spokane">
+      <data key="d0">0.5007239706537225</data>
+    </edge>
+    <edge source="WA_ellensburg" target="WA_olympia">
+      <data key="d0">0.4454522693323641</data>
+    </edge>
+    <edge source="WA_ellensburg" target="WA_seattle">
+      <data key="d0">0.3818208955855594</data>
+    </edge>
+    <edge source="WA_olympia" target="WA_richland">
+      <data key="d0">0.5078014961479017</data>
+    </edge>
+    <edge source="WA_olympia" target="WA_spokane">
+      <data key="d0">0.49309959297303907</data>
+    </edge>
+    <edge source="WA_olympia" target="WA_seattle">
+      <data key="d0">0.2924467140339654</data>
+    </edge>
+    <edge source="WA_richland" target="WA_spokane">
+      <data key="d0">0.6494444585501135</data>
+    </edge>
+    <edge source="WA_richland" target="WA_seattle">
+      <data key="d0">0.3686526358284487</data>
+    </edge>
+    <edge source="WI_la_crosse" target="WI_madison">
+      <data key="d0">0.6636266129784323</data>
+    </edge>
+    <edge source="WI_la_crosse" target="WI_shawano">
+      <data key="d0">0.6143768134871325</data>
+    </edge>
+    <edge source="WI_madison" target="WI_milwaukee">
+      <data key="d0">0.7728479641655289</data>
+    </edge>
+    <edge source="WI_madison" target="WI_shawano">
+      <data key="d0">0.6555432566242115</data>
+    </edge>
+    <edge source="WI_milwaukee" target="WI_shawano">
+      <data key="d0">0.5715629559724215</data>
+    </edge>
+  </graph>
+</graphml>

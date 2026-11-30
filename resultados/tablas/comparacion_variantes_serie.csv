@@ -1,0 +1,4 @@
+variante,corr_cerca (<150 km),corr_lejos (>2000 km),contraste_espacial,comunidades,modularidad,estabilidad_ARI,coherencia_geografica
+Serie tal cual,0.329,0.085,0.244,6,0.603,0.719,0.746
+Sin ciclo anual,0.278,-0.003,0.281,7,0.596,0.867,0.793
+Anomalías diarias,0.542,-0.017,0.559,7,0.73,0.906,0.497
