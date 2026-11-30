@@ -1,0 +1,141 @@
+estacion,estado,ciudad,lat,lon
+AL_birmingham,AL,Birmingham,33.52066,-86.80249
+AL_mobile,AL,Mobile,30.69436,-88.04305
+AL_montgomery,AL,Montgomery,32.36681,-86.29997
+AK_anchorage,AK,Anchorage,61.21806,-149.90028
+AK_fairbanks,AK,Fairbanks,64.83778,-147.71638
+AK_juneau,AK,Juneau,58.30194,-134.41972
+AZ_phoenix,AZ,Phoenix,33.44838,-112.07404
+AZ_tucson,AZ,Tucson,32.22174,-110.92648
+AZ_yuma,AZ,Yuma,32.72532,-114.6244
+AR_fort_smith,AR,Fort Smith,35.38592,-94.39855
+AR_little_rock,AR,Little Rock,34.74648,-92.28959
+CA_anaheim,CA,Anaheim,33.83529,-117.9145
+CA_bakersfield,CA,Bakersfield,35.37329,-119.01871
+CA_eureka,CA,Eureka,40.80207,-124.16367
+CA_fresno,CA,Fresno,36.74773,-119.77237
+CA_los_angeles,CA,Los Angeles,34.05223,-118.24368
+CA_riverside,CA,Riverside,33.95335,-117.39616
+CA_sacramento,CA,Sacramento,38.58157,-121.4944
+CA_san_bernardino_county,CA,San Bernardino County,34.10834,-117.28977
+CA_san_diego,CA,San Diego,32.71571,-117.16472
+CA_san_francisco,CA,San Francisco,37.77493,-122.41942
+CA_san_jose,CA,San Jose,37.33939,-121.89496
+CO_colorado_springs,CO,Colorado Springs,38.83388,-104.82136
+CO_denver,CO,Denver,39.73915,-104.9847
+CO_grand_junction,CO,Grand Junction,39.06387,-108.55065
+CT_hartford,CT,Hartford,41.76371,-72.68509
+DC_washington,DC,Washington,38.89511,-77.03637
+DE_dover,DE,Dover,39.15817,-75.52437
+FL_jacksonville,FL,Jacksonville,30.33218,-81.65565
+FL_miami,FL,Miami,25.77427,-80.19366
+FL_orlando,FL,Orlando,28.53834,-81.37924
+FL_tallahassee,FL,Tallahassee,30.43826,-84.28073
+FL_tampa,FL,Tampa,27.94752,-82.45843
+GA_atlanta,GA,Atlanta,33.749,-84.38798
+GA_augusta,GA,Augusta,33.47097,-81.97484
+HI_honolulu,HI,Honolulu,21.30694,-157.85834
+ID_boise,ID,Boise,43.6135,-116.20345
+ID_idaho_falls,ID,Idaho Falls,43.46658,-112.03414
+IL_aurora,IL,Aurora,41.76058,-88.32007
+IL_champaign,IL,Champaign,40.11642,-88.24338
+IL_chicago,IL,Chicago,41.85003,-87.65005
+IN_fort_wayne,IN,Fort Wayne,41.1306,-85.12886
+IN_indianapolis,IN,Indianapolis,39.76838,-86.15804
+IA_des_moines,IA,Des Moines,41.60054,-93.60911
+IA_fort_madison,IA,Fort Madison,40.62976,-91.31515
+IA_mason_city,IA,Mason City,43.15357,-93.20104
+KS_dodge_city,KS,Dodge City,37.7528,-100.01708
+KS_kansas_city,KS,Kansas City,39.11417,-94.62746
+KS_wichita,KS,Wichita,37.69224,-97.33754
+KY_lexington,KY,Lexington,37.98869,-84.47772
+KY_louisville,KY,Louisville,38.25424,-85.75941
+KY_paducah,KY,Paducah,37.08339,-88.60005
+LA_baton_rouge,LA,Baton Rouge,30.44332,-91.18747
+LA_shreveport,LA,Shreveport,32.52515,-93.75018
+MA_boston,MA,Boston,42.35843,-71.05977
+MA_worcester,MA,Worcester,42.26259,-71.80229
+MD_baltimore,MD,Baltimore,39.29038,-76.61219
+ME_orono,ME,Orono,44.88312,-68.67198
+ME_portland,ME,Portland,43.65737,-70.2589
+MI_bay_city,MI,Bay City,43.59447,-83.88886
+MI_detroit,MI,Detroit,42.33143,-83.04575
+MI_grand_rapids,MI,Grand Rapids,42.96336,-85.66809
+MN_duluth,MN,Duluth,46.78327,-92.10658
+MN_st_paul,MN,St. Paul,44.93441,-93.05994
+MO_jefferson_city,MO,Jefferson City,38.5767,-92.17352
+MO_springfield,MO,Springfield,37.21533,-93.29824
+MO_st_louis,MO,St. Louis,38.62727,-90.19789
+MS_jackson,MS,Jackson,32.29876,-90.18481
+MT_billings,MT,Billings,45.78329,-108.50069
+MT_kalispell,MT,Kalispell,48.19579,-114.31291
+NE_kearney,NE,Kearney,40.69946,-99.08148
+NE_lincoln,NE,Lincoln,40.8,-96.66696
+NE_omaha,NE,Omaha,41.25626,-95.94043
+NJ_edison,NJ,Edison,40.51872,-74.4121
+NH_concord,NH,Concord,43.20814,-71.53757
+NH_portsmouth,NH,Portsmouth,43.07704,-70.75766
+NM_albuquerque,NM,Albuquerque,35.08449,-106.65114
+NM_carlsbad,NM,Carlsbad,32.42067,-104.22884
+NM_navajo_lake,NM,Navajo Lake,36.80028,-107.61255
+NV_las_vegas,NV,Las Vegas,36.17497,-115.13722
+NV_reno,NV,Reno,39.52963,-119.8138
+NY_albany,NY,Albany,42.65258,-73.75623
+NY_lockport,NY,Lockport,43.17061,-78.69031
+NY_new_york_city,NY,New York City,40.71427,-74.00597
+NY_rochester,NY,Rochester,43.15478,-77.61556
+NY_syracuse,NY,Syracuse,43.04812,-76.14742
+NY_yaphank,NY,Yaphank,40.83677,-72.91705
+NC_charlotte,NC,Charlotte,35.22709,-80.84313
+NC_greensboro,NC,Greensboro,36.07264,-79.79198
+NC_raleigh,NC,Raleigh,35.7721,-78.63861
+NC_wilmington,NC,Wilmington,34.23556,-77.94604
+ND_bismarck,ND,Bismarck,46.80833,-100.78374
+OH_cincinnati,OH,Cincinnati,39.12711,-84.51439
+OH_cleveland,OH,Cleveland,41.4995,-81.69541
+OH_columbus,OH,Columbus,39.96118,-82.99879
+OH_toledo,OH,Toledo,41.66394,-83.55521
+OK_oklahoma_city,OK,Oklahoma City,35.46756,-97.51643
+OK_tulsa,OK,Tulsa,36.15398,-95.99277
+OR_corvallis,OR,Corvallis,44.56457,-123.26204
+OR_portland,OR,Portland,45.52345,-122.67621
+PA_bloomsburg,PA,Bloomsburg,41.0037,-76.45495
+PA_philadelphia,PA,Philadelphia,39.95238,-75.16362
+PA_pittsburgh,PA,Pittsburgh,40.44062,-79.99589
+PR_san_juan,PR,San Juan,18.46633,-66.10572
+RI_providence,RI,Providence,41.82399,-71.41283
+SC_columbia,SC,Columbia,34.00071,-81.03481
+SD_pierre,SD,Pierre,44.36832,-100.35097
+SD_rapid_city,SD,Rapid City,44.08054,-103.23101
+TN_knoxville,TN,Knoxville,35.96064,-83.92074
+TN_memphis,TN,Memphis,35.14953,-90.04898
+TN_nashville,TN,Nashville,36.16589,-86.78444
+TX_amarillo,TX,Amarillo,35.222,-101.8313
+TX_austin,TX,Austin,30.26715,-97.74306
+TX_corpus_christi,TX,Corpus Christi,27.80058,-97.39638
+TX_dallas,TX,Dallas,32.78306,-96.80667
+TX_el_paso,TX,El Paso,31.75872,-106.48693
+TX_fort_worth,TX,Fort Worth,32.72541,-97.32085
+TX_harlingen,TX,Harlingen,26.19063,-97.6961
+TX_houston,TX,Houston,29.76328,-95.36327
+TX_laredo,TX,Laredo,27.50641,-99.50754
+TX_lubbock,TX,Lubbock,33.57786,-101.85517
+TX_san_angelo,TX,San Angelo,31.46377,-100.43704
+TX_san_antonio,TX,San Antonio,29.42412,-98.49363
+UT_salt_lake_city,UT,Salt Lake City,40.76078,-111.89105
+UT_st_george,UT,St. George,37.10415,-113.58412
+VA_harrisonburg,VA,Harrisonburg,38.44957,-78.86892
+VA_richmond,VA,Richmond,37.55376,-77.46026
+VA_virginia_beach,VA,Virginia Beach,36.85293,-75.97799
+VT_burlington,VT,Burlington,44.47588,-73.21207
+WA_ellensburg,WA,Ellensburg,46.99651,-120.54785
+WA_olympia,WA,Olympia,47.04491,-122.90169
+WA_richland,WA,Richland,46.28569,-119.28446
+WA_seattle,WA,Seattle,47.60621,-122.33207
+WA_spokane,WA,Spokane,47.65966,-117.42908
+WV_charleston,WV,Charleston,38.34982,-81.63262
+WI_la_crosse,WI,La Crosse,43.80136,-91.23958
+WI_madison,WI,Madison,43.07305,-89.40123
+WI_milwaukee,WI,Milwaukee,43.0389,-87.90647
+WI_shawano,WI,Shawano,44.78221,-88.60899
+WY_casper,WY,Casper,42.86663,-106.31308
