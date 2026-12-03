@@ -1,8 +1,14 @@
 # Comunidades de estaciones RadNet según su radiación gamma ambiental
 
-Proyecto final de **Datos Masivos II** · Licenciatura en Ciencia de Datos
+Proyecto final de **Datos Masivos II**
 
-**Equipo:** Esteva Gallegos Carlos Fabián · León Navarrete Adam Edmundo · Munive Ramírez Ibrahim
+**Autor(es):** 
+
+Esteva Gallegos Carlos Fabián 
+
+León Navarrete Adam Edmundo
+
+Munive Ramírez Ibrahim
 
 ## Pregunta
 
@@ -15,7 +21,7 @@ Proyecto final de **Datos Masivos II** · Licenciatura en Ciencia de Datos
 Cada estación se resume en una serie diaria limpia (PCA), las estaciones se conectan según qué tan parecidas son esas series (grafo kNN), se mide cuáles son centrales (PageRank), se agrupan (Louvain) y se busca cuáles se salen de su grupo y no por la lluvia.
 
 ```
-CSV horarios ─► F0 diario ─► F1 PCA ─► F2 grafo ─► F3 PageRank ─► F4 Louvain ─► F5 desvío persistente
+CSV horarios ─> F0 diario -> F1 PCA -> F2 gráfica -> F3 PageRank -> F4 Louvain -> F5 desvío persistente
 ```
 
 ## Resultados principales
